@@ -11,12 +11,22 @@
       "permanent": true
     },
     {
+      "source": "/portfolio/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/application",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/application/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/application/index.html",
       "destination": "/",
       "permanent": true
     },
